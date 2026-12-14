@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: os-project
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: os-project
+  template:
+    metadata:
+      labels:
+        app: os-project
+    spec:
+      containers:
+        - name: os-project
+          image: 30601088800778/os-project:latest
+          ports:
+            - containerPort: 80
