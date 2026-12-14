@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">PERSONAL WORKSPACE</p>
+        <h1>My Tasks</h1>
+        <p class="subtitle">Keep track of what matters today.</p>
+      </div>
+      <div class="date" id="today"></div>
+    </header>
+
+    <section class="summary" aria-label="Task summary">
+      <article class="stat-card">
+        <span class="stat-label">Total tasks</span>
+        <strong id="total-count">0</strong>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Completed</span>
+        <strong id="completed-count">0</strong>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Remaining</span>
+        <strong id="remaining-count">0</strong>
+      </article>
+    </section>
+
+    <section class="task-panel">
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" type="text" placeholder="What needs to be done?" maxlength="100" autocomplete="off" required>
+        <button type="submit">Add task <span aria-hidden="true">+</span></button>
+      </form>
+
+      <div class="list-heading">
+        <h2>Task list</h2>
+        <span id="task-count-label">0 items</span>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-state" class="empty-state">No tasks yet. Add your first task above.</p>
+    </section>
+
+    <footer>Tasks are saved locally in this browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
